@@ -1,0 +1,6 @@
+@Ticket_Dashboard_Server_HostAddress = http://localhost:5254
+
+GET {{Ticket_Dashboard_Server_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
